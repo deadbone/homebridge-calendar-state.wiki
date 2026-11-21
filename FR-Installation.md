@@ -3,7 +3,7 @@
 # Compatibilité
 
 - Homebridge : `^1.8.0 || ^2.0.0`
-- Node.js : `^22.12.0 || ^24.0.0`
+- Node.js : `^22.12.0 || ^24.0.0`. Pour Node.js 26, installez `homebridge-calendar-state@beta` et utilisez Homebridge 2.5.0 ou une version ultérieure.
 - Type de plugin : plateforme dynamique
 - Format de module : CommonJS
 
